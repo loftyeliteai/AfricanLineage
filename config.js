@@ -1,5 +1,5 @@
 window.AFRICAN_LINEAGE_CONFIG = {
-  supabaseUrl: "https://YOUR-PROJECT-ID.supabase.co",
-  supabaseAnonKey: "YOUR-SUPABASE-ANON-PUBLIC-KEY",
+  supabaseUrl: "https://iwkyswqllkijjnyovrnt.supabase.co",
+  supabaseAnonKey: "sb_publishable_OhoGndpUf7dWSurzIReKCQ_Wxmr6SSp",
   supabaseStorageBucket: "family-media"
 };
